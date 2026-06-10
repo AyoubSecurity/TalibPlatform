@@ -145,7 +145,3 @@ sudo apt-get install fonts-liberation fonts-noto-cjk
 
 Feel free to use and modify this application for personal or educational purposes.
 
----
-
-*Built with ❤️ for the Ummah*
-
