@@ -1,147 +1,144 @@
-# مصحف - Modern Quran Viewer
+<p align="center">
+  <img src="assets/banner.png" alt="Talib | طالب" width="100%">
+</p>
 
-A beautiful, modern Islamic-inspired Quran PDF viewer built with Python and PyQt5.
+<p align="center">
+  <b>A calm, beautiful companion for seeking knowledge.</b><br>
+  Books, Tafsir, Hadith and Adhkar — in one free Android app.
+</p>
+
+<p align="center">
+  <a href="https://github.com/USERNAME/talib/releases/latest"><img src="assets/download.png" alt="Download APK" height="56"></a>
+  &nbsp;
+  <a href="https://t.me/talibapp"><img src="assets/telegram.png" alt="Telegram" height="56"></a>
+</p>
+
+<p align="center">
+  🌐 <a href="https://USERNAME.github.io/talib/">USERNAME.github.io/talib</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-7.0%2B-1B9A6C?style=flat-square" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/Free-No%20ads-D6BE8C?style=flat-square" alt="Free, no ads">
+  <img src="https://img.shields.io/badge/Languages-العربية%20%7C%20English-0F644A?style=flat-square" alt="Arabic and English">
+</p>
+
+---
+
+# 🇬🇧 English
+
+## What is Talib?
+
+**Talib** (طالب — "student") is a free app for students of knowledge. Read your PDF books, study Tafsir, browse Hadith and keep your daily Adhkar — all in a clean, comfortable design that is easy on the eyes.
+
+No account. No ads. Your library stays on your phone.
+
+<p align="center">
+  <img src="assets/showcase.png" alt="Talib screenshots" width="100%">
+</p>
 
 ## Features
 
-✨ **Welcome Screen**: Greets users with "مرحبا" in elegant green text - 1 second smooth fade transition  
-📖 **Full-Screen PDF Display**: PDF pages scale perfectly to fit your entire window  
-🔍 **Advanced Zoom Controls**: 
-  - Keyboard shortcuts: `Ctrl+` to zoom in, `Ctrl-` to zoom out
-  - Mouse wheel: Hold `Ctrl` + scroll for smooth zooming
-  - Zoom range: 50% to 300%
-📚 **Chapter Sidebar**: All 114 Surahs (Chapters) with Arabic names in an easy-to-scroll list  
-🎨 **Modern Islamic Design**: Clean, minimalist interface with Islamic color scheme (green)  
-🖱️ **Full Navigation**: Next/Previous buttons, chapter jumping, page indicators  
-⌨️ **Keyboard Friendly**: Multiple ways to navigate and control zoom  
+**📚 Library**
+- Add your own PDF books and see them as beautiful covers.
+- Group books into folders by dragging one onto another.
+- Smooth reader with pinch-to-zoom, page memory and a quick scroll handle.
+- Save pages and add short notes.
 
-## Requirements
+**📖 Tafsir**
+- Great books such as As-Saadi, Ibn Kathir, At-Tabari, Al-Qurtubi, Al-Baghawi, Al-Jalalayn, Al-Muyassar, Al-Wasit and Ibn Ashur — download only the ones you want.
+- Verse cards you can copy, search and jump to.
+- Remembers where you stopped. Works offline once downloaded.
 
-- Python 3.7+
-- PyQt5
-- PyMuPDF (fitz)
+**🕋 Hadith**
+- Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Sunan at-Tirmidhi, Sunan an-Nasa'i, Sunan Ibn Majah, Muwatta Malik, Musnad Ahmad, Sunan ad-Darimi, Riyad as-Salihin, Bulugh al-Maram and Al-Adab Al-Mufrad.
+- Download each book once, then search it instantly offline.
+- Bookmark hadiths and copy them in one tap.
 
-## Installation
+**🌙 Adhkar**
+- Morning and evening Adhkar with a simple tap counter.
 
-1. Make sure you have Python installed
-2. Create a virtual environment:
-   ```bash
-   python3 -m venv venv
-   ```
+**🎨 Made for comfort**
+- Three themes: Light, Dark and a warm Comfort mode for long reading.
+- Arabic or English interface, your choice of digits and fonts.
+- Four app icons to pick from.
 
-3. Activate the virtual environment:
-   - **Linux/Mac**:
-     ```bash
-     source venv/bin/activate
-     ```
-   - **Windows**:
-     ```bash
-     venv\Scripts\activate
-     ```
+## Install
 
-4. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+1. Tap **Download APK** above and get the latest file from *Releases*.
+2. Open the file on your phone.
+3. If asked, allow installing from this source.
+4. Done — enjoy!
 
-## Usage
+> Requires Android 7.0 or newer. Internet is only needed to download Tafsir and Hadith books.
 
-### Easy Run (Linux/Mac)
-Make the script executable and run:
-```bash
-chmod +x run.sh
-./run.sh
-```
+## Join the community
 
-### Manual Run
-```bash
-source venv/bin/activate  # or venv\Scripts\activate on Windows
-python3 quran_viewer.py
-```
+News, updates and feedback: **[t.me/talibapp](https://t.me/talibapp)**
 
-## File Structure
+---
 
-```
-MushafProject/
-├── quran_viewer.py      # Main application (with zoom & smooth transitions)
-├── mushaf.pdf           # Quran PDF file
-├── requirements.txt     # Python dependencies
-├── run.sh              # Launch script (Linux/Mac)
-├── README.md           # This file
-└── FEATURES.md         # Detailed features guide
-```
+<div dir="rtl">
 
-## Controls & Shortcuts
+# 🇸🇦 العربية
 
-### Zoom Controls
-| Action | Method |
-|--------|--------|
-| Zoom In | `Ctrl` + `+` or click "🔍+ تكبير" or `Ctrl` + Scroll Up |
-| Zoom Out | `Ctrl` + `-` or click "تصغير -🔍" or `Ctrl` + Scroll Down |
-| Reset Zoom | Click "🔄 إعادة تعيين" button |
+## ما هو «طالب»؟
 
-### Navigation
-- **Next Page**: 
-  - Click "الصفحة التالية >" button
-  - Scroll UP with mouse wheel
-  - Press ↑ (Up) or ← (Left) arrow
-- **Previous Page**: 
-  - Click "< صفحة سابقة" button
-  - Scroll DOWN with mouse wheel
-  - Press ↓ (Down) or → (Right) arrow
-- **Jump to Chapter**: Click any chapter in the left sidebar (transfers to page + 3)
-- **Zoom + Scroll**: Use `Ctrl` + mouse wheel to zoom, normal scroll for page navigation
+**طالب** تطبيق مجاني لطلاب العلم. اقرأ كتبك بصيغة PDF، وادرس التفسير، وتصفّح الحديث، وحافظ على أذكارك اليومية — بتصميم هادئ مريح للعين.
 
-## How to Use
+بلا حساب. بلا إعلانات. مكتبتك تبقى على هاتفك.
 
-1. **Launch the Application**: Run using the run script or command above
-2. **Welcome Screen**: 1 second smooth transition showing "مرحبا"
-3. **Main Viewer**: 
-   - View Quran pages with perfect window scaling
-   - Use zoom controls for detailed reading
-   - Click chapters to jump between sections
-   - Use scroll bars for large zoomed pages
+<p align="center">
+  <img src="assets/showcase.png" alt="لقطات من التطبيق" width="100%">
+</p>
 
-## Customization
+## المميزات
 
-To modify the application, edit `quran_viewer.py`:
-- Change colors: Look for `#2ecc71` (green) and `#ffffff` (white) in the stylesheet
-- Adjust fonts: Modify the `QFont()` calls
-- Change welcome message: Edit the text in `WelcomeScreen` class
-- Adjust transition speed: Change `setDuration()` values (in milliseconds)
+**📚 المكتبة**
+- أضف كتبك بصيغة PDF وتصفّحها بأغلفة جميلة.
+- اجمع الكتب في مجموعات بسحب كتاب فوق آخر.
+- قارئ سلس بتكبير بإصبعين، ويتذكّر صفحتك، مع مقبض تمرير سريع.
+- احفظ الصفحات وأضف ملاحظات قصيرة.
 
-## Troubleshooting
+**📖 التفسير**
+- كتب مثل تفسير السعدي وابن كثير والطبري والقرطبي والبغوي والجلالين والميسر والوسيط وابن عاشور — نزّل ما تريده فقط.
+- بطاقات للآيات يمكن نسخها والبحث فيها والانتقال إليها.
+- يتذكّر موضع توقفك، ويعمل دون إنترنت بعد التنزيل.
 
-**"mushaf.pdf not found" error**: Make sure the PDF file is in the same directory as the script.
+**🕋 الحديث**
+- صحيح البخاري، صحيح مسلم، سنن أبي داود، سنن الترمذي، سنن النسائي، سنن ابن ماجه، موطأ مالك، مسند أحمد، سنن الدارمي، رياض الصالحين، بلوغ المرام، والأدب المفرد.
+- نزّل كل كتاب مرة واحدة ثم ابحث فيه فورًا دون إنترنت.
+- احفظ الأحاديث المفضلة وانسخها بلمسة واحدة.
 
-**Display issues on Linux**: You may need additional libraries:
-```bash
-sudo apt-get install libxkbcommon-x11-0
-```
+**🌙 الأذكار**
+- أذكار الصباح والمساء مع عدّاد بسيط باللمس.
 
-**Arabic text not displaying properly**: The application uses system fonts. Make sure Arabic fonts are installed:
-```bash
-# Ubuntu/Debian
-sudo apt-get install fonts-liberation fonts-noto-cjk
-```
+**🎨 صُمّم لراحتك**
+- ثلاثة أوضاع: فاتح، داكن، ووضع مريح دافئ للقراءة الطويلة.
+- واجهة عربية أو إنجليزية، مع اختيار الأرقام والخطوط.
+- أربع أيقونات للتطبيق لتختار منها.
 
-## Architecture Notes
+## التثبيت
 
-- **PyQt5**: Provides the GUI framework with modern widgets
-- **PyMuPDF (fitz)**: Handles PDF rendering with high-quality output at multiple zoom levels
-- **QPropertyAnimation**: Smooth fade transitions between screens
-- **Event Handling**: Keyboard shortcuts and mouse wheel events for intuitive control
-- **Responsive Layout**: Scales to fit any window size
+1. اضغط **تحميل التطبيق** أعلاه ونزّل أحدث ملف من *Releases*.
+2. افتح الملف على هاتفك.
+3. عند الطلب، اسمح بالتثبيت من هذا المصدر.
+4. انتهى — بارك الله فيك!
 
-## What's New in This Version
+> يتطلب أندرويد 7.0 أو أحدث. الإنترنت مطلوب فقط لتنزيل كتب التفسير والحديث.
 
-✨ **Fixed Display Size**: PDF now scales perfectly to window size instead of tiny top-left corner  
-🔍 **Zoom Functionality**: Multiple zoom methods (keyboard, mouse wheel, buttons)  
-⚡ **Smooth Transitions**: Beautiful fade-in/fade-out animations (1 second duration)  
-📏 **Zoom Range**: 50% to 300% for flexible viewing  
-💾 **Zoom Persistence**: Zoom level maintained while navigating pages  
+## انضم إلى المجتمع
 
-## License
+الأخبار والتحديثات والملاحظات: **[t.me/talibapp](https://t.me/talibapp)**
 
-Feel free to use and modify this application for personal or educational purposes.
+</div>
 
+---
+
+<p align="center">
+  Built by <b>Ayoub Zouargui</b> ·
+  <a href="https://www.linkedin.com/in/ayoub-zouargui-a3711125a">LinkedIn</a> ·
+  <a href="https://github.com/AyoubSecurity">GitHub</a>
+</p>
+
+<p align="center"><sub>طالب · Talib — رفيقك في طلب العلم</sub></p>
