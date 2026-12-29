@@ -25,8 +25,6 @@
 
 ---
 
-# 🇬🇧 English
-
 ## What is Talib?
 
 **Talib** (طالب — "student") is a free app for students of knowledge. Read your PDF books, study Tafsir, browse Hadith and keep your daily Adhkar — all in a clean, comfortable design that is easy on the eyes.
@@ -80,9 +78,7 @@ News, updates and feedback: **[t.me/talibapp](https://t.me/talibapp)**
 
 <div dir="rtl">
 
-# 🇸🇦 العربية
-
-## ما هو «طالب»؟
+## ما هي منصة «طالب»؟
 
 **طالب** تطبيق مجاني لطلاب العلم. اقرأ كتبك بصيغة PDF، وادرس التفسير، وتصفّح الحديث، وحافظ على أذكارك اليومية — بتصميم هادئ مريح للعين.
 
